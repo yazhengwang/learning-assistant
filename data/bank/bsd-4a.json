@@ -1,0 +1,2583 @@
+[
+  {
+    "id": "bsd-4a-u1-001",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "数位与计数单位"
+    ],
+    "type": "choice",
+    "difficulty": 2,
+    "stem": "10 个一百万是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一百万"
+      },
+      {
+        "key": "B",
+        "text": "一千万"
+      },
+      {
+        "key": "C",
+        "text": "一亿"
+      },
+      {
+        "key": "D",
+        "text": "十万"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "相邻两个计数单位之间的进率是 10，10 个一百万是一千万。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-002",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "大数的读法和写法"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "下面各数中，一个零也不读的是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "5060300"
+      },
+      {
+        "key": "B",
+        "text": "5603000"
+      },
+      {
+        "key": "C",
+        "text": "5006030"
+      },
+      {
+        "key": "D",
+        "text": "5000630"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "5603000 读作五百六十万三千，每级末尾的 0 不读，其余数位没有 0。其他三个数中间都有 0，都要读出来。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-003",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "大数的读法和写法"
+    ],
+    "type": "fill",
+    "difficulty": 4,
+    "stem": "一个数由 6 个千万、5 个十万和 8 个十组成，这个数是（　）。",
+    "answers": [
+      "60500080"
+    ],
+    "analysis": "6 个千万是 60000000，5 个十万是 500000，8 个十是 80，合起来是 60500080。注意百万位、万位、千位、百位上都是 0。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-004",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "大数的改写"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "7080000 改写成以「万」为单位的数是（　）。",
+    "answers": [
+      "708万"
+    ],
+    "analysis": "把末尾的 4 个 0 去掉，加上「万」字，7080000 = 708 万。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-005",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "近似数"
+    ],
+    "type": "fill",
+    "difficulty": 4,
+    "stem": "49□982≈50万，□里最小能填（　）。",
+    "answers": [
+      "5"
+    ],
+    "analysis": "四舍五入到万位，要看千位上的数字。千位上的数字等于或大于 5 时，才能向万位进 1，49 万约等于 50 万。所以□里最小填 5。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-006",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "近似数"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "近似数一定比原来的数小。",
+    "answers": [
+      false
+    ],
+    "analysis": "用四舍五入取近似数时，可能比原来的数小（四舍），也可能比原来的数大（五入）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-007",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "数位与计数单位"
+    ],
+    "type": "judge",
+    "difficulty": 1,
+    "stem": "最小的自然数是 0。",
+    "answers": [
+      true
+    ],
+    "analysis": "自然数从 0 开始，一个也没有用 0 表示，所以最小的自然数是 0。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-008",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "大数的改写"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "40080000 里面有（　）个万。",
+    "options": [
+      {
+        "key": "A",
+        "text": "400"
+      },
+      {
+        "key": "B",
+        "text": "4008"
+      },
+      {
+        "key": "C",
+        "text": "40080"
+      },
+      {
+        "key": "D",
+        "text": "4000"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "40080000 去掉末尾的 4 个 0 是 4008，所以 40080000 里面有 4008 个万。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-009",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "大数的读法和写法"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "一个数由 5 个亿、6 个万和 3 个一组成，这个数是（　）。",
+    "answers": [
+      "500060003"
+    ],
+    "analysis": "5 个亿是 500000000，6 个万是 60000，3 个一是 3，合起来是 500060003。中间空着的数位上都写 0。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-010",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "大数的读法和写法"
+    ],
+    "type": "choice",
+    "difficulty": 4,
+    "stem": "下面各数中，读出两个零的是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "6060600"
+      },
+      {
+        "key": "B",
+        "text": "6600600"
+      },
+      {
+        "key": "C",
+        "text": "6006600"
+      },
+      {
+        "key": "D",
+        "text": "6660000"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "6060600 读作六百零六万零六百，读出两个零。6600600 读作六百六十万零六百，6006600 读作六百万零六千六百，都只读出一个零；6660000 读作六百六十六万，一个零也不读。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-011",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "数位与计数单位"
+    ],
+    "type": "choice",
+    "difficulty": 2,
+    "stem": "一（个）、十、百、千、万……都是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "计数单位"
+      },
+      {
+        "key": "B",
+        "text": "数位"
+      },
+      {
+        "key": "C",
+        "text": "位数"
+      },
+      {
+        "key": "D",
+        "text": "数字"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "一（个）、十、百、千、万、十万、百万、千万、亿……都是计数单位。每个计数单位所占的位置叫做数位。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-012",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "大数的读法和写法"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "一个数由 8 个百万和 4 个千组成，这个数写作（　）。",
+    "answers": [
+      "8004000"
+    ],
+    "analysis": "8 个百万是 8000000，4 个千是 4000，合起来是 8004000。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-013",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "数位与计数单位"
+    ],
+    "type": "judge",
+    "difficulty": 3,
+    "stem": "个位、十位、百位、千位……都是数位。",
+    "answers": [
+      true
+    ],
+    "analysis": "每个计数单位所占的位置叫做数位，如个位、十位、百位、千位、万位等。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-014",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "近似数"
+    ],
+    "type": "choice",
+    "difficulty": 5,
+    "stem": "一个数省略万位后面的尾数约是 38 万，这个数最大是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "379999"
+      },
+      {
+        "key": "B",
+        "text": "384999"
+      },
+      {
+        "key": "C",
+        "text": "385000"
+      },
+      {
+        "key": "D",
+        "text": "389999"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "省略万位后面的尾数要看千位。千位上的数字小于 5 时直接舍去，所以最大是 384999。385000 的千位是 5，要向前一位进一，约等于 39 万。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u1-015",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 1,
+    "points": [
+      "数位与计数单位"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "比最小的六位数大 1 的数是（　）。",
+    "answers": [
+      "100001"
+    ],
+    "analysis": "最小的六位数是 100000，比它大 1 的数是 100001。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-001",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "线的认识"
+    ],
+    "type": "judge",
+    "difficulty": 1,
+    "stem": "一条射线的长度是 5 厘米。",
+    "answers": [
+      false
+    ],
+    "analysis": "射线只有一个端点，可以向一端无限延伸，不能度量长度。线段有两个端点，可以度量长度。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-002",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "线的认识"
+    ],
+    "type": "choice",
+    "difficulty": 1,
+    "stem": "过一点可以画（　）条直线。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "无数"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "analysis": "直线可以向两端无限延伸，经过一点可以向不同方向画出无数条直线。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-003",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "角的度量"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "钟面上 3 时整，时针和分针所成的角是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "30°"
+      },
+      {
+        "key": "B",
+        "text": "60°"
+      },
+      {
+        "key": "C",
+        "text": "90°"
+      },
+      {
+        "key": "D",
+        "text": "120°"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "analysis": "钟面被分成 12 个大格，每个大格是 30°。3 时整，时针指向 3，分针指向 12，之间有 3 个大格，3×30°=90°。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-004",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "角的分类"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "一个周角是（　）度。",
+    "answers": [
+      "360",
+      "360°",
+      "360度"
+    ],
+    "analysis": "一条射线绕它的端点旋转一周所成的角是周角，1 周角 = 360°。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-005",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "相交与垂直"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "两条直线相交成直角时，这两条直线互相垂直。",
+    "answers": [
+      true
+    ],
+    "analysis": "两条直线相交成直角，就说这两条直线互相垂直，其中一条直线叫做另一条直线的垂线。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-006",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "角的分类"
+    ],
+    "type": "choice",
+    "difficulty": 2,
+    "stem": "下面各角中，钝角是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "35°"
+      },
+      {
+        "key": "B",
+        "text": "90°"
+      },
+      {
+        "key": "C",
+        "text": "108°"
+      },
+      {
+        "key": "D",
+        "text": "180°"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "analysis": "大于 90° 而小于 180° 的角是钝角。35° 是锐角，90° 是直角，180° 是平角。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-007",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "平移与平行"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "在同一平面内，不相交的两条直线叫做（　）。",
+    "answers": [
+      "互相平行",
+      "平行线",
+      "平行"
+    ],
+    "analysis": "在同一平面内，不相交的两条直线叫做互相平行，其中一条直线叫做另一条直线的平行线。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-008",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "角的分类"
+    ],
+    "type": "judge",
+    "difficulty": 3,
+    "stem": "大于 90° 的角都是钝角。",
+    "answers": [
+      false
+    ],
+    "analysis": "钝角要同时满足大于 90°、小于 180°。180° 的角是平角，360° 的角是周角，它们都不是钝角。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-009",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "角的分类"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "一个平角是（　）度。",
+    "answers": [
+      "180",
+      "180°",
+      "180度"
+    ],
+    "analysis": "角的两边成一条直线时，这样的角叫做平角，1 平角 = 180°。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-010",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "角的度量"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "3 个 45° 的角合起来是（　）度。",
+    "answers": [
+      "135",
+      "135°",
+      "135度"
+    ],
+    "analysis": "45°×3=135°。这个角大于 90° 且小于 180°，是钝角。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-011",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "相交与垂直"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "从直线外一点到这条直线所画的线段中，最短的是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "垂直线段"
+      },
+      {
+        "key": "B",
+        "text": "水平方向的线段"
+      },
+      {
+        "key": "C",
+        "text": "斜着的线段"
+      },
+      {
+        "key": "D",
+        "text": "每条线段一样长"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "从直线外一点到这条直线所画的垂直线段最短，它的长度叫做这点到直线的距离。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-012",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "平移与平行"
+    ],
+    "type": "judge",
+    "difficulty": 3,
+    "stem": "两条平行线之间的距离处处相等。",
+    "answers": [
+      true
+    ],
+    "analysis": "两条直线互相平行时，它们之间所有垂直线段的长度都相等，所以距离处处相等。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-013",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "角的度量"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "钟面上 6 时整，时针和分针所成的角是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "平角"
+      },
+      {
+        "key": "B",
+        "text": "直角"
+      },
+      {
+        "key": "C",
+        "text": "锐角"
+      },
+      {
+        "key": "D",
+        "text": "周角"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "6 时整，时针指向 6，分针指向 12，两根针正好在一条直线上，所成的角是 180°，是平角。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-014",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "角的分类"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "大于 90° 且小于 180° 的角是钝角。",
+    "answers": [
+      true
+    ],
+    "analysis": "钝角要同时满足大于 90°、小于 180°。等于 90° 的是直角，等于 180° 的是平角。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-015",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "线的认识"
+    ],
+    "type": "fill",
+    "difficulty": 1,
+    "stem": "线段有（　）个端点。",
+    "answers": [
+      "2",
+      "两",
+      "二"
+    ],
+    "analysis": "线段有两个端点，可以度量长度；射线只有一个端点；直线没有端点。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u2-016",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 2,
+    "points": [
+      "角的度量"
+    ],
+    "type": "choice",
+    "difficulty": 4,
+    "stem": "一副三角尺上的角是 30°、45°、60° 和 90°，用这两个角拼在一起，不能拼出的角是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "75°"
+      },
+      {
+        "key": "B",
+        "text": "105°"
+      },
+      {
+        "key": "C",
+        "text": "150°"
+      },
+      {
+        "key": "D",
+        "text": "80°"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "analysis": "30°+45°=75°，45°+60°=105°，60°+90°=150°，这些角都能拼出来。80° 不能由 30°、45°、60°、90° 中的两个角相加得到。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-001",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "三位数乘两位数"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "305×24=（　）。",
+    "answers": [
+      "7320"
+    ],
+    "analysis": "305×24=305×20+305×4=6100+1220=7320。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-002",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "三位数乘两位数"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "125×80=（　）。",
+    "answers": [
+      "10000",
+      "1万"
+    ],
+    "analysis": "125×8=1000，再在积的末尾添上一个 0，125×80=10000。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-003",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "积的变化规律"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "两个数相乘，一个乘数扩大到原来的 10 倍，另一个乘数不变，积（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "不变"
+      },
+      {
+        "key": "B",
+        "text": "扩大到原来的 10 倍"
+      },
+      {
+        "key": "C",
+        "text": "缩小到原来的十分之一"
+      },
+      {
+        "key": "D",
+        "text": "扩大到原来的 100 倍"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "一个乘数不变，另一个乘数扩大到原来的 10 倍，积也随着扩大到原来的 10 倍。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-004",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "乘法估算"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "396×21 的积最接近（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "8000"
+      },
+      {
+        "key": "B",
+        "text": "9000"
+      },
+      {
+        "key": "C",
+        "text": "4000"
+      },
+      {
+        "key": "D",
+        "text": "10000"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "396×21=8316，与 8000 相差 316，与 9000 相差 684，所以最接近 8000。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-005",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "积的变化规律"
+    ],
+    "type": "judge",
+    "difficulty": 3,
+    "stem": "250×40 的积的末尾有 3 个 0。",
+    "answers": [
+      false
+    ],
+    "analysis": "250×40=10000，积的末尾有 4 个 0。先算 25×4=100，再添上两个 0，一共是 4 个 0。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-006",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "乘法的简便计算"
+    ],
+    "type": "fill",
+    "difficulty": 4,
+    "stem": "128×25×4=（　）。",
+    "answers": [
+      "12800"
+    ],
+    "analysis": "先算 25×4=100，再算 128×100=12800。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-007",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "三位数乘两位数"
+    ],
+    "type": "judge",
+    "difficulty": 1,
+    "stem": "0 乘任何数都得 0。",
+    "answers": [
+      true
+    ],
+    "analysis": "0 乘任何数都得 0。例如 0×123=0。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-008",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "三位数乘两位数"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "125×18=（　）。",
+    "answers": [
+      "2250"
+    ],
+    "analysis": "125×18=125×20-125×2=2500-250=2250。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-009",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "三位数乘两位数"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "240×35=（　）。",
+    "answers": [
+      "8400"
+    ],
+    "analysis": "先算 24×35=840，再在积的末尾添上一个 0，240×35=8400。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-010",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "积的变化规律"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "两个数相乘，两个乘数都扩大到原来的 10 倍，积（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "扩大到原来的 10 倍"
+      },
+      {
+        "key": "B",
+        "text": "扩大到原来的 100 倍"
+      },
+      {
+        "key": "C",
+        "text": "扩大到原来的 1000 倍"
+      },
+      {
+        "key": "D",
+        "text": "不变"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "两个乘数分别扩大到原来的 10 倍，积就扩大到原来的 10×10=100 倍。例如 20×30=600，是 2×3=6 的 100 倍。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-011",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "乘法估算"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "一所学校有 21 个班，每班约 48 人，全校大约有（　）人。",
+    "options": [
+      {
+        "key": "A",
+        "text": "800"
+      },
+      {
+        "key": "B",
+        "text": "1000"
+      },
+      {
+        "key": "C",
+        "text": "1200"
+      },
+      {
+        "key": "D",
+        "text": "1500"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "把 21 看作 20，48 看作 50，20×50=1000，所以全校大约有 1000 人。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-012",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "积的变化规律"
+    ],
+    "type": "judge",
+    "difficulty": 4,
+    "stem": "两个数相乘，积一定大于其中的任何一个乘数。",
+    "answers": [
+      false
+    ],
+    "analysis": "不一定。例如 5×1=5，积等于乘数；0×8=0，积也等于乘数 0。当一个乘数是 0 或 1 时，积不会大于乘数。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-013",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "三位数乘两位数"
+    ],
+    "type": "fill",
+    "difficulty": 5,
+    "stem": "用 1、2、3、4 四个数字组成三位数乘两位数的算式（每个数字只用一次），积最大是（　）。",
+    "answers": [
+      "1312"
+    ],
+    "analysis": "要使积最大，较大的数字要放在两个乘数的最高位上。组成的算式中积最大的是 421×3 或 41×32，其中 41×32=1312 最大，421×3=1263。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-014",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "三位数乘两位数"
+    ],
+    "type": "choice",
+    "difficulty": 2,
+    "stem": "计算 150×30 时，可以先算 15×3=45，再在积的末尾添上（　）个 0。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "150 的末尾有一个 0，30 的末尾有一个 0，一共两个 0。先算 15×3=45，再添上两个 0，得 4500。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-015",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "三位数乘两位数"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "最大的三位数乘最小的两位数，积是（　）。",
+    "answers": [
+      "9990"
+    ],
+    "analysis": "最大的三位数是 999，最小的两位数是 10，999×10=9990。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-016",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "乘法的简便计算"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "25×28=（　）。",
+    "answers": [
+      "700"
+    ],
+    "analysis": "25×28=25×4×7=100×7=700。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u3-017",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 3,
+    "points": [
+      "乘法的简便计算"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "125×16=（　）。",
+    "answers": [
+      "2000"
+    ],
+    "analysis": "125×16=125×8×2=1000×2=2000。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u4-001",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 4,
+    "points": [
+      "观察的范围"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "站得越高，看到的范围越大。",
+    "answers": [
+      true
+    ],
+    "analysis": "观察点越高，视线越开阔，能看到的范围就越大。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u4-002",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 4,
+    "points": [
+      "从不同位置观察物体"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "从不同的位置观察同一个物体，看到的形状可能不同。",
+    "answers": [
+      true
+    ],
+    "analysis": "观察的位置不同，看到的形状往往不同。例如从正面、侧面和上面看同一个物体，看到的形状常常不一样。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u4-003",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 4,
+    "points": [
+      "观察的范围"
+    ],
+    "type": "choice",
+    "difficulty": 2,
+    "stem": "小明在楼上往窗外看，所在的楼层越高，看到的范围（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "越大"
+      },
+      {
+        "key": "B",
+        "text": "越小"
+      },
+      {
+        "key": "C",
+        "text": "不变"
+      },
+      {
+        "key": "D",
+        "text": "无法确定"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "观察点越高，看到的范围越大，所以楼层越高，看到的范围越大。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u4-004",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 4,
+    "points": [
+      "从不同位置观察物体"
+    ],
+    "type": "choice",
+    "difficulty": 2,
+    "stem": "用手机给同一座建筑物拍照，离建筑物越远，建筑物在照片中（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "越大"
+      },
+      {
+        "key": "B",
+        "text": "越小"
+      },
+      {
+        "key": "C",
+        "text": "大小不变"
+      },
+      {
+        "key": "D",
+        "text": "一定看不清"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "离物体越远，物体在视野中占的比例越小，所以在照片中显得越小。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u4-005",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 4,
+    "points": [
+      "观察的范围"
+    ],
+    "type": "judge",
+    "difficulty": 3,
+    "stem": "被墙挡住的景物，站到更高的地方有可能看到。",
+    "answers": [
+      true
+    ],
+    "analysis": "站到更高的位置，视线可以越过墙顶，原来被墙挡住的景物就可能看到了。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u4-006",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 4,
+    "points": [
+      "观察的范围"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "观察物体时，观察点越高，看到的范围越（　）。",
+    "answers": [
+      "大"
+    ],
+    "analysis": "观察点越高，看到的范围越大。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u4-007",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 4,
+    "points": [
+      "从不同位置观察物体"
+    ],
+    "type": "judge",
+    "difficulty": 3,
+    "stem": "只从一个方向观察物体，看到的就是物体的全部。",
+    "answers": [
+      false
+    ],
+    "analysis": "从一个方向只能看到物体的一部分。要了解物体的整体形状，需要从正面、侧面、上面等不同位置观察。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u4-008",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 4,
+    "points": [
+      "观察的范围"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "走近一座高塔时，塔在视线中（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "越来越大"
+      },
+      {
+        "key": "B",
+        "text": "越来越小"
+      },
+      {
+        "key": "C",
+        "text": "大小不变"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "离物体越近，物体在视线中显得越大；离物体越远，显得越小。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-001",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "乘法分配律"
+    ],
+    "type": "fill",
+    "difficulty": 5,
+    "stem": "35×99+35=（　）。",
+    "answers": [
+      "3500"
+    ],
+    "analysis": "35×99+35=35×(99+1)=35×100=3500，这里运用了乘法分配律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-002",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "简便计算"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "25×7×4=（　）。",
+    "answers": [
+      "700"
+    ],
+    "analysis": "先算 25×4=100，再算 100×7=700，这里运用了乘法交换律和乘法结合律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-003",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "加法运算律"
+    ],
+    "type": "choice",
+    "difficulty": 2,
+    "stem": "66+58+42=66+(58+42)，这里运用了（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "加法交换律"
+      },
+      {
+        "key": "B",
+        "text": "加法结合律"
+      },
+      {
+        "key": "C",
+        "text": "乘法结合律"
+      },
+      {
+        "key": "D",
+        "text": "乘法分配律"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "三个数相加，先把后两个数相加，再和第一个数相加，结果不变，这叫做加法结合律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-004",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "乘法分配律"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "(a+b)×c=a×c+b×c，这是乘法分配律。",
+    "answers": [
+      true
+    ],
+    "analysis": "两个数的和乘一个数，等于把这两个数分别乘这个数，再把积相加，这就是乘法分配律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-005",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "乘法分配律"
+    ],
+    "type": "choice",
+    "difficulty": 4,
+    "stem": "计算 101×75，最简便的方法是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "100×75+75"
+      },
+      {
+        "key": "B",
+        "text": "100×75"
+      },
+      {
+        "key": "C",
+        "text": "101×70+5"
+      },
+      {
+        "key": "D",
+        "text": "100×75+1"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "101×75=(100+1)×75=100×75+1×75=7575，运用乘法分配律计算最简便。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-006",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "加法运算律"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "48+102+52=（　）。",
+    "answers": [
+      "202"
+    ],
+    "analysis": "先算 48+52=100，再算 100+102=202。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-007",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "简便计算"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "36×102=（　）。",
+    "answers": [
+      "3672"
+    ],
+    "analysis": "36×102=36×100+36×2=3600+72=3672，这里运用了乘法分配律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-008",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "乘法分配律"
+    ],
+    "type": "fill",
+    "difficulty": 4,
+    "stem": "99×38+38=（　）。",
+    "answers": [
+      "3800"
+    ],
+    "analysis": "99×38+38=38×(99+1)=38×100=3800，这里运用了乘法分配律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-009",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "加法运算律"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "88+56+44=（　）。",
+    "answers": [
+      "188"
+    ],
+    "analysis": "先算 56+44=100，再算 88+100=188，这里运用了加法结合律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-010",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "乘法运算律"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "25×(4×8)=(25×4)×8，这里运用了（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "乘法交换律"
+      },
+      {
+        "key": "B",
+        "text": "乘法结合律"
+      },
+      {
+        "key": "C",
+        "text": "乘法分配律"
+      },
+      {
+        "key": "D",
+        "text": "加法结合律"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "三个数相乘，先把前两个数相乘，或先把后两个数相乘，积不变，这叫做乘法结合律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-011",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "乘法分配律"
+    ],
+    "type": "judge",
+    "difficulty": 3,
+    "stem": "25×(40+4)=25×40+25×4，这里运用了乘法分配律。",
+    "answers": [
+      true
+    ],
+    "analysis": "两个数的和乘一个数，可以先把这两个数分别乘这个数，再把积相加，这就是乘法分配律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-012",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "乘法分配律"
+    ],
+    "type": "choice",
+    "difficulty": 4,
+    "stem": "下面计算 98×15 的方法中，最简便的是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "100×15-2×15"
+      },
+      {
+        "key": "B",
+        "text": "98×10+98×5"
+      },
+      {
+        "key": "C",
+        "text": "90×15+8×15"
+      },
+      {
+        "key": "D",
+        "text": "列竖式计算"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "98×15=(100-2)×15=100×15-2×15=1500-30=1470。把 98 看作接近的整百数 100，计算起来最简便。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-013",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "加法运算律"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "a+b=b+a，运用了加法（　）律。",
+    "answers": [
+      "交换"
+    ],
+    "analysis": "交换两个加数的位置，和不变，这叫做加法交换律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-014",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "乘法运算律"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "a×b=b×a，运用了乘法（　）律。",
+    "answers": [
+      "交换"
+    ],
+    "analysis": "交换两个乘数的位置，积不变，这叫做乘法交换律。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u5-015",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 5,
+    "points": [
+      "简便计算"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "25×(40+4)=（　）。",
+    "answers": [
+      "1100"
+    ],
+    "analysis": "25×(40+4)=25×40+25×4=1000+100=1100。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-001",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "切开立体图形"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "用平面去切正方体，切面不可能是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正方形"
+      },
+      {
+        "key": "B",
+        "text": "长方形"
+      },
+      {
+        "key": "C",
+        "text": "三角形"
+      },
+      {
+        "key": "D",
+        "text": "圆"
+      }
+    ],
+    "answers": [
+      "D"
+    ],
+    "analysis": "正方体的面都是平的，平面切出来的切面由直线围成，可能是三角形、正方形、长方形、平行四边形、梯形、五边形或六边形，不可能是圆。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-002",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "切开立体图形"
+    ],
+    "type": "judge",
+    "difficulty": 4,
+    "stem": "用平面去切正方体，切面最多是六边形。",
+    "answers": [
+      true
+    ],
+    "analysis": "正方体有 6 个面，一个平面最多可以和这 6 个面都相交，这时切面是六边形，所以切面的边数最多是 6。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-003",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "切开立体图形"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "用平面去切正方体，切面一定是正方形。",
+    "answers": [
+      false
+    ],
+    "analysis": "切面的形状与切的位置和方向有关。平行于任意一个面去切，切面是正方形；换个方向去切，切面可能是长方形、三角形等。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-004",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "搭建立体大楼"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "至少用（　）个同样大的小正方体可以拼成一个较大的正方体。",
+    "answers": [
+      "8",
+      "八"
+    ],
+    "analysis": "较大的正方体每条棱上至少有 2 个小正方体，需要 2×2×2=8 个。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-005",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "搭建立体大楼"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "把 3 个同样的小正方体排成一排，从上面看，看到的图形是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正方形"
+      },
+      {
+        "key": "B",
+        "text": "长方形"
+      },
+      {
+        "key": "C",
+        "text": "三角形"
+      },
+      {
+        "key": "D",
+        "text": "圆"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "从上面看，每个小正方体的上面都是一个正方形，3 个正方形排成一排，组成一个长方形。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-006",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "立体图形的认识"
+    ],
+    "type": "fill",
+    "difficulty": 1,
+    "stem": "正方体有（　）个面。",
+    "answers": [
+      "6",
+      "六"
+    ],
+    "analysis": "正方体有 6 个面，每个面都是大小相同的正方形。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-007",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "切开立体图形"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "把一个正方体切成两个完全一样的长方体，至少需要切（　）刀。",
+    "answers": [
+      "1",
+      "一"
+    ],
+    "analysis": "从正方体的中间，平行于任意一个面切一刀，就能把它切成两个完全一样的长方体。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-008",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "切开立体图形"
+    ],
+    "type": "judge",
+    "difficulty": 4,
+    "stem": "把一个大正方体切成 8 个同样大的小正方体，至少要切 3 刀。",
+    "answers": [
+      true
+    ],
+    "analysis": "沿着前后、左右、上下三个方向，各从正中间切一刀，一共 3 刀，就能得到 2×2×2=8 个同样大的小正方体。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-009",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "立体图形的认识"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "正方体无论怎么翻滚，朝上的面的形状都是正方形。",
+    "answers": [
+      true
+    ],
+    "analysis": "正方体的 6 个面都是完全相同的正方形，所以无论哪个面朝上，形状都是正方形。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u6-010",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 6,
+    "points": [
+      "搭建立体大楼"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "用同样大的小正方体搭一个两层的大正方体，下层和上层各需要（　）个小正方体。",
+    "answers": [
+      "4",
+      "四"
+    ],
+    "analysis": "每层是一个 2×2 的正方形，需要 4 个小正方体。两层一共 8 个。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-001",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "单价、数量与总价"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "每支钢笔 12 元，买 8 支一共需要（　）元。",
+    "answers": [
+      "96"
+    ],
+    "analysis": "单价×数量=总价，12×8=96（元）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-002",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "速度、时间与路程"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "一辆汽车每小时行 85 千米，4 小时行（　）千米。",
+    "answers": [
+      "340"
+    ],
+    "analysis": "速度×时间=路程，85×4=340（千米）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-003",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "速度、时间与路程"
+    ],
+    "type": "choice",
+    "difficulty": 2,
+    "stem": "已知路程和时间，求速度，应该用（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "路程×时间"
+      },
+      {
+        "key": "B",
+        "text": "路程÷时间"
+      },
+      {
+        "key": "C",
+        "text": "时间÷路程"
+      },
+      {
+        "key": "D",
+        "text": "路程+时间"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "速度×时间=路程，所以速度=路程÷时间。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-004",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "相遇问题"
+    ],
+    "type": "choice",
+    "difficulty": 5,
+    "stem": "小明每分钟走 60 米，小红每分钟走 55 米，两人从相距 460 米的两地同时出发，相向而行。（　）分钟后两人相遇。",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "10"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "两人每分钟一共走 60+55=115（米），相遇时间=路程÷速度和=460÷115=4（分钟）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-005",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "单价、数量与总价"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "总价÷数量=单价。",
+    "answers": [
+      true
+    ],
+    "analysis": "单价×数量=总价，所以总价÷数量=单价，总价÷单价=数量。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-006",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "总量与分量"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "一本故事书共 120 页，已经看了 45 页，还剩（　）页没看。",
+    "answers": [
+      "75"
+    ],
+    "analysis": "总量减去已经看的部分就是剩下的部分，120-45=75（页）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-007",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "速度、时间与路程"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "一辆汽车 3 小时行驶 225 千米，它的速度是每小时（　）千米。",
+    "answers": [
+      "75"
+    ],
+    "analysis": "速度=路程÷时间，225÷3=75（千米）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-008",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "单价、数量与总价"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "小明用 50 元买了 5 本同样的笔记本，每本（　）元。",
+    "answers": [
+      "10"
+    ],
+    "analysis": "单价=总价÷数量，50÷5=10（元）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-009",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "速度、时间与路程"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "一辆汽车的速度是 80 千米/时，行驶 400 千米需要（　）小时。",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "8"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "时间=路程÷速度，400÷80=5（小时）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-010",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "相遇问题"
+    ],
+    "type": "choice",
+    "difficulty": 4,
+    "stem": "甲、乙两人同时从相距 600 米的两地相向而行，甲每分钟走 70 米，乙每分钟走 80 米，（　）分钟后两人相遇。",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "5"
+      },
+      {
+        "key": "D",
+        "text": "6"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "analysis": "两人每分钟一共走 70+80=150（米），相遇时间=路程÷速度和=600÷150=4（分钟）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-011",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "速度、时间与路程"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "速度=路程÷时间。",
+    "answers": [
+      true
+    ],
+    "analysis": "因为速度×时间=路程，所以速度=路程÷时间，时间=路程÷速度。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-012",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "总量与分量"
+    ],
+    "type": "fill",
+    "difficulty": 2,
+    "stem": "一筐苹果重 25 千克，8 筐这样的苹果共重（　）千克。",
+    "answers": [
+      "200"
+    ],
+    "analysis": "每筐的重量乘筐数就是总重量，25×8=200（千克）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-013",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "单价、数量与总价"
+    ],
+    "type": "fill",
+    "difficulty": 4,
+    "stem": "买 6 支铅笔用了 18 元，照这样计算，买 15 支同样的铅笔需要（　）元。",
+    "answers": [
+      "45"
+    ],
+    "analysis": "每支铅笔 18÷6=3（元），15 支需要 3×15=45（元）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-014",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "单价、数量与总价"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "每件上衣 120 元，每条裤子 90 元，买 3 套衣服（一套是一件上衣配一条裤子）一共要（　）元。",
+    "options": [
+      {
+        "key": "A",
+        "text": "210"
+      },
+      {
+        "key": "B",
+        "text": "360"
+      },
+      {
+        "key": "C",
+        "text": "630"
+      },
+      {
+        "key": "D",
+        "text": "660"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "analysis": "一套衣服 120+90=210（元），3 套需要 210×3=630（元）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u7-015",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 7,
+    "points": [
+      "速度、时间与路程"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "李叔叔骑自行车每分钟行 250 米，他 1 小时能行（　）米。",
+    "answers": [
+      "15000",
+      "15000米"
+    ],
+    "analysis": "1 小时=60 分钟，250×60=15000（米）。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u8-001",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 8,
+    "points": [
+      "条形统计图"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "在条形统计图中，直条越长，表示的数量越多。",
+    "answers": [
+      true
+    ],
+    "analysis": "条形统计图用直条的长短表示数量的多少，直条越长，表示的数量越多。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u8-002",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 8,
+    "points": [
+      "条形统计图"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "条形统计图能清楚地看出各种数量的多少。",
+    "answers": [
+      true
+    ],
+    "analysis": "条形统计图用直条的长短表示数量的多少，能清楚地看出各种数量的多少。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u8-003",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 8,
+    "points": [
+      "条形统计图"
+    ],
+    "type": "choice",
+    "difficulty": 2,
+    "stem": "在条形统计图中，如果 1 格表示 5 个单位，那么 4 格表示（　）个单位。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "15"
+      },
+      {
+        "key": "C",
+        "text": "20"
+      },
+      {
+        "key": "D",
+        "text": "25"
+      }
+    ],
+    "answers": [
+      "C"
+    ],
+    "analysis": "1 格表示 5 个单位，4 格表示 5×4=20 个单位。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u8-004",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 8,
+    "points": [
+      "条形统计图"
+    ],
+    "type": "fill",
+    "difficulty": 3,
+    "stem": "在条形统计图中，1 格表示 10 人，表示 45 人需要（　）格。",
+    "answers": [
+      "4.5",
+      "4格半",
+      "四格半",
+      "4又1/2"
+    ],
+    "analysis": "45÷10=4.5，所以需要 4 格半。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u8-005",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 8,
+    "points": [
+      "条形统计图"
+    ],
+    "type": "judge",
+    "difficulty": 3,
+    "stem": "在同一个条形统计图中，每一格表示的数量必须相同。",
+    "answers": [
+      true
+    ],
+    "analysis": "在同一个条形统计图中，每一格表示的数量必须相同，否则直条的长短就不能正确反映数量的多少。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u8-006",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 8,
+    "points": [
+      "条形统计图"
+    ],
+    "type": "choice",
+    "difficulty": 3,
+    "stem": "下面的事情中，最适合用条形统计图表示的是（　）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "各兴趣小组的人数"
+      },
+      {
+        "key": "B",
+        "text": "一天的气温变化情况"
+      },
+      {
+        "key": "C",
+        "text": "上学路上用的时间"
+      },
+      {
+        "key": "D",
+        "text": "以上都不适合"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "analysis": "条形统计图能清楚地表示各种数量的多少，各兴趣小组的人数适合用条形统计图表示。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u8-007",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 8,
+    "points": [
+      "条形统计图"
+    ],
+    "type": "fill",
+    "difficulty": 1,
+    "stem": "在条形统计图中，直条越（　），表示的数量越多。",
+    "answers": [
+      "长"
+    ],
+    "analysis": "条形统计图用直条的长短表示数量的多少，直条越长，表示的数量越多。",
+    "source": "自编"
+  },
+  {
+    "id": "bsd-4a-u8-008",
+    "grade": "四年级",
+    "subject": "数学",
+    "book": "北师大版",
+    "term": "上册",
+    "unit": 8,
+    "points": [
+      "条形统计图"
+    ],
+    "type": "judge",
+    "difficulty": 2,
+    "stem": "在条形统计图中，直条越长，表示的数量越少。",
+    "answers": [
+      false
+    ],
+    "analysis": "条形统计图中，直条越长，表示的数量越多。",
+    "source": "自编"
+  }
+]

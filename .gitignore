@@ -1,0 +1,12 @@
+node_modules/
+web/dist/
+.env
+.env.*
+!.env.example
+*_副本
+.DS_Store
+
+# 运行时数据：数据库、数据库日志文件、自动生成的密钥
+data/*.db
+data/*.db-*
+data/.secret

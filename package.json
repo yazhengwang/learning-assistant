@@ -1,0 +1,23 @@
+{
+  "name": "learning-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "学习助手：按教材单元和知识点出题、自动判分、错题本",
+  "scripts": {
+    "dev": "node --no-warnings=ExperimentalWarning server/src/app.js & vite --config web/vite.config.js",
+    "build": "vite build --config web/vite.config.js",
+    "start": "node --no-warnings=ExperimentalWarning server/src/app.js",
+    "test": "node --no-warnings=ExperimentalWarning --test \"server/test/*.test.js\"",
+    "check-bank": "node scripts/check-bank.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
